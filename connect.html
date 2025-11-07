@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+
+
+
+    <style>
+
+
+      * {
+        font-family: "Lexend Deca", sans-serif;
+        font-size: 16px;
+      }
+
+      
+.lexend-deca-name {
+  font-family: "Lexend Deca", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+      body {
+        color: white;
+
+      
+        
+        /* background: #2F00C9;
+background: linear-gradient(90deg, rgba(47, 0, 201, 1) 0%, rgba(37, 0, 132, 1) 100%); */
+        /* 
+background: #3d163d;
+background: radial-gradient(circle, rgba(61, 22, 61, 1) 0%, rgba(0, 0, 0, 1) 100%);
+ */
+
+        background-image: url(./bg.png);
+      }
+
+      .header {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-top: 1%;
+        padding-bottom: 2%;
+      }
+
+      .header h1{
+        margin: 10px;
+        font-size: 30px;
+      }
+      .header h4 {
+        margin: 10px;
+        font-size: 18px;
+      }
+
+
+      .navbar {
+        display: flex;
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        height: 50px;
+        justify-content: center;
+        align-items: center;
+        gap: 5%;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 16px;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        
+      }
+
+      .navbar li {
+        list-style: none;
+        width: 8%;
+        text-decoration: none;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .navbar li:hover {
+        height: 100%;
+
+        /* background: rgba(255, 255, 255, 0.2); */
+        border-radius: 16px;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(2px);
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        transition: all 0.3s ease 0s;
+      }
+
+      .navbar li a {
+        text-decoration: none;
+        color: white;
+        transition: all 0.3s ease 0s;
+      }
+
+      .current {
+        height: 100%;
+        border-bottom-left-radius: 0px;
+        border-bottom-right-radius: 0px;
+        border-bottom: 2px solid white;
+      }
+
+      .footer {
+        display: flex;
+
+        height: 50px;
+        justify-content: center;
+        align-items: center;
+        gap: 5%;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 16px;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      .main-container {
+        border-radius: 25px;
+
+        height: auto;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 2%;
+        margin-bottom: 2%;
+
+        /* background-color: aliceblue; */
+      }
+
+
+
+      
+      .r-t-div h4 {
+        margin: 0;
+        margin-left: 4%;
+        padding-bottom: 3%;
+        padding-top: 1%;
+      }
+
+            .r-t-div h5 {
+        margin: 0;
+        margin-left: 2.5%;
+
+      }
+
+
+
+
+      .job-header {
+  display: flex;
+  
+  justify-content: space-between;
+  
+  
+
+}
+
+.job-header .dates {
+  text-align: right; 
+  margin-right: 2.5%;
+}
+  .r-t-div a {
+    text-decoration: none;
+    color: white;
+    padding-left: 4%;
+   }       
+h5 a {
+        text-decoration: none;
+        color: white;
+}
+.r-t-div .con{
+  padding-left: 4%;
+
+}
+
+      .r-t-div {
+display: flex;
+flex-direction: column;
+justify-content: center;
+width: 60%;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 16px;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        padding-bottom: 2.5%;
+
+      }
+
+      
+
+      @media (max-width: 768px) {
+
+        .navbar {
+          justify-content: center;
+          gap: 2%;
+          flex-wrap: wrap;
+          height: auto;
+          /* padding: 8px; */
+          font-size: small;
+          margin-bottom: 30px;
+
+        }
+        .navbar li {
+          flex: 0 0 auto;
+          /* height: 10%; */
+          width: auto;
+          padding: 10px 14px;
+        }
+        .navbar li a {
+          font-size: 0.95rem;
+        }
+        .header {
+          padding-top: 3%;
+          padding-bottom: 3%;
+        }
+        .header h1 {
+          font-size: x-large;
+        }
+        .header h4 {
+          font-size: auto;
+        }
+        .main-container {
+          
+
+          height: auto;
+          padding-top: 18px;
+          padding: 0;
+          margin: 0px;
+          margin-bottom: 5%;
+
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          font-size: small;
+
+
+
+        }
+        .r-t-div{
+          font-size: small;
+        }
+
+        
+        .footer {
+          height: auto;
+          padding: 10px 12px;
+          gap: 8px;
+          font-size: 0.92rem;
+        }
+         
+        
+        .con{
+          display: flex;
+          gap: 15px;
+          /* justify-content: center; */
+          /* align-items: center; */
+          flex-direction: column;
+        }
+
+      }
+
+      @media (max-width: 426px) {
+        .navbar {
+          gap: 10px;
+          padding: 10px;
+        }
+        .navbar li {
+          width: 100px;
+          justify-content: center;
+        }
+        .navbar li a {
+          font-size: 0.95rem;
+        }
+        .header h1 {
+          font-size: auto;
+        }
+        .header h4 {
+          font-size: auto;
+        }
+        .main-container {
+          height: auto;
+          margin-bottom: 8%;
+          /* padding: 14px; */
+          flex-direction: column;
+          font-size: small;
+
+
+        }
+
+
+  .r-t-div{
+          font-size: small;
+          width: 100%;
+        }
+
+
+         
+        .con{
+          display: flex;
+          gap: 15px;
+          /* justify-content: center; */
+          /* align-items: center; */
+          flex-direction: column;
+        }
+
+
+        .footer {
+          font-size: 0.88rem;
+          padding: 12px;
+        }
+ 
+
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h1 class="lexend-deca-name">Himanshu Namdeo</h1>
+      <h4 class="lexend-deca-name">
+        Full Stack Developer Driving Innovation through Scalable MERN and Python
+        Architectures.
+      </h4>
+    </div>
+
+    <nav class="navbar">
+      <li class="pages"><a href="index.html">Home</a></li>
+      <li class="pages"><a href="projects.html">Projects</a></li>
+      <li class="pages"><a href="curriculum.html">Curriculum</a></li>
+      <li class="pages current"><a href="connect.html">Connect</a></li>
+    </nav>
+
+    <div class="main-container">
+  
+
+
+<div class="r-t-div">
+  <br>  <br>
+  <h4>Contact</h4>
+   <div class="con"><span><a></a><i class="fa-solid fa-location-dot"></i> Sagar M.P. 470226</a></span><span> <a href="tel:+919898989898"><i class="fa-solid fa-phone"></i> +91 62600624871</a> </span> <span> <a href="mailto:Gthimna@gmail.com"
+            ><i class="fa-solid fa-envelope"></i> Gthimna@gmail.com</a
+          ></span></div>
+<br>
+  <h4>Get in touch on social media</h4>
+
+
+           
+          
+
+        
+          <a href="https://www.linkedin.com/in/himanshna/"
+            ><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a
+          >
+<br>
+          <a href="https://www.instagram.com/himanshna/"><i class="fa-brands fa-instagram"></i> Instagram</a>
+
+
+<br>
+ <a href="https://github.com/himanshna"
+            ><i class="fa-brands fa-github"></i> Github</a
+          >
+<br>
+          <a href="https://www.linkedin.com/in/himanshna/"
+            ><i class="fa-brands fa-x-twitter"></i> Twitter</a
+          >
+<br>
+          <a href="https://www.instagram.com/himanshna/"><i class="fa-brands fa-instagram"></i> Instagram</a>
+
+
+
+<br> 
+<br>
+
+
+
+
+
+</div>
+
+    </div>
+
+    <div class="footer">
+      © 2025 Himanshu Namdeo ·  Designed & developed with 💛 care, precision &
+      passion.
+    </div>
+  </body>
+</html>
